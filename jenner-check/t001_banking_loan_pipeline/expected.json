@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-14T14:12:00Z",
+  "_captured_run_id": "r_8a2772631b184c6d9fbb1baf4d476783",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Loan_Transactions (60 rows, 5 columns).",
+    "NOTE: Wrote Clean_Loan_Data (60 rows, 14 columns).",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

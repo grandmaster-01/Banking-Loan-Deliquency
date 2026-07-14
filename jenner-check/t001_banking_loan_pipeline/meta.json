@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_banking_loan_pipeline",
+  "source_file": "Project_1.sas",
+  "source_blob_sha": "c4fcfcfafaf5c6821f15ea4f843031bb56e75c60",
+  "source_commit": "22b799d0926850e6cffc10dd574b8ec8c6604f42",
+  "notes": "End-to-end delinquency pipeline: merge of customer + loan datasets, derived Account_Age/Total_Liability/Delinquency_Flag, then PROC MEANS/SQL/FREQ/CORR/LOGISTIC/TRANSPOSE. The two PROC IMPORT steps that read CSVs from an absolute /home path are replaced by inline DATA steps holding a 60-row sample drawn from the project's own bundled CSVs; all analysis is the author's, unchanged."
+}
